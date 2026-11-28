@@ -138,8 +138,8 @@ export function Navbar() {
       ref={navRef}
       className={`sticky top-0 z-50 w-full transition-all duration-200 motion-reduce:transition-none ${
         isScrolled
-          ? "bg-white/95 backdrop-blur-md shadow-[0_4px_20px_rgba(15,35,66,0.06)] border-b border-[#E3ECF8]"
-          : "bg-white/80 backdrop-blur-xs border-b border-transparent"
+          ? "bg-[#F5F9FF]/95 backdrop-blur-md shadow-[0_4px_20px_rgba(15,35,66,0.05)] border-b border-[#E3ECF8]"
+          : "bg-transparent border-b border-transparent"
       }`}
     >
       <nav
