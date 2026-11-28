@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    width: 1200px;
+    height: 630px;
+    overflow: hidden;
+    background: #F5F9FF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+  .glow1 {
+    position: absolute;
+    top: -120px;
+    right: -100px;
+    width: 650px;
+    height: 650px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(20, 184, 166, 0.28), transparent 66%);
+  }
+  .glow2 {
+    position: absolute;
+    bottom: -150px;
+    left: -120px;
+    width: 700px;
+    height: 700px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(37, 99, 235, 0.22), transparent 66%);
+  }
+  .card {
+    position: relative;
+    z-index: 10;
+    background: #FFFFFF;
+    border: 1.5px solid #E3ECF8;
+    border-radius: 36px;
+    padding: 60px 80px;
+    box-shadow: 0 24px 60px rgba(15, 35, 66, 0.10);
+    display: flex;
+    align-items: center;
+    gap: 36px;
+  }
+  .wordmark {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .brand-title {
+    font-size: 56px;
+    font-weight: 800;
+    color: #0F2342;
+    letter-spacing: -0.03em;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+  }
+  .dotless {
+    position: relative;
+    display: inline-block;
+  }
+  .dot {
+    position: absolute;
+    left: 50%;
+    top: -2px;
+    margin-left: -7.5px;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background: #14B8A6;
+  }
+  .brand-sub {
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: 0.52em;
+    color: #0F2342;
+    margin-top: 10px;
+    padding-left: 2px;
+  }
+</style>
+</head>
+<body>
+  <div class="glow1"></div>
+  <div class="glow2"></div>
+  <div class="card">
+    <!-- SVG Vector Logo Mark -->
+    <svg width="150" height="85" viewBox="430 150 690 390" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="og-lg" x1="0" y1="1" x2="1" y2="0">
+          <stop offset="0" stop-color="#1D4ED8" />
+          <stop offset="1" stop-color="#14B8A6" />
+        </linearGradient>
+      </defs>
+      <g fill="#0F2342">
+        <path d="M588 443V240Q588 210 625 190L685 165V418Z" />
+        <path d="M588 523V478L685 458Q678 480 650 495Z" />
+        <path d="M817 296V235Q817 205 850 183L910 160V345L860 360L833 358Q845 340 840 325Q835 305 817 296Z" />
+        <path d="M817 525V380L910 345V450Q910 490 870 510Z" />
+      </g>
+      <path d="M726 280L806 326L726 372Z" fill="url(#og-lg)" stroke="url(#og-lg)" stroke-width="22" stroke-linejoin="round" />
+      <path d="M568 334C490 372 440 420 445 455C450 490 520 500 600 482C720 455 860 410 915 385C1010 348 1060 300 1040 240C1030 210 960 195 912 215C990 215 1035 235 1030 262C1020 310 940 360 850 390C740 428 620 468 540 467C490 466 470 450 475 430C485 395 520 360 568 334Z" fill="url(#og-lg)" />
+    </svg>
+    <div class="wordmark">
+      <div class="brand-title">
+        <span>Hypnoc</span>
+        <span class="dotless">ı<i class="dot"></i></span>
+        <span>s</span>
+      </div>
+      <div class="brand-sub">MEDIA</div>
+    </div>
+  </div>
+</body>
+</html>
