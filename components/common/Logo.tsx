@@ -4,6 +4,7 @@ import Link from "next/link";
 interface LogoProps {
   className?: string;
   variant?: "full" | "footer";
+  size?: "header" | "default";
 }
 
 export function LogoMark({
@@ -52,7 +53,7 @@ export function LogoMark({
   );
 }
 
-export function Logo({ className = "", variant = "full" }: LogoProps) {
+export function Logo({ className = "", variant = "full", size = "default" }: LogoProps) {
   if (variant === "footer") {
     return (
       <Link
@@ -65,17 +66,20 @@ export function Logo({ className = "", variant = "full" }: LogoProps) {
     );
   }
 
+  const markHeight = size === "header" ? 42 : 36;
+  const markWidth = size === "header" ? 74 : 64;
+
   return (
     <Link
       href="/"
-      className={`inline-flex items-center gap-3 text-[#0F2342] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2563EB] rounded-lg ${className}`}
+      className={`inline-flex items-center gap-3 text-[#0F2342] whitespace-nowrap shrink-0 flex-shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2563EB] rounded-lg ${className}`}
     >
-      <LogoMark width={64} height={36} />
+      <LogoMark width={markWidth} height={markHeight} />
       {/* Visually-hidden accessible text without dotless-i hack for screen readers */}
       <span className="sr-only">Hypnocis Media</span>
       {/* Visual styled wordmark hidden from assistive technology */}
-      <div className="leading-none select-none" aria-hidden="true">
-        <div className="font-extrabold text-[24px] tracking-[-0.03em] text-[#0F2342]">
+      <div className="leading-none select-none whitespace-nowrap shrink-0 flex-shrink-0" aria-hidden="true">
+        <div className="font-extrabold text-[24px] tracking-[-0.03em] text-[#0F2342] whitespace-nowrap">
           Hypnoc
           <span className="relative inline-block">
             ı
@@ -86,7 +90,7 @@ export function Logo({ className = "", variant = "full" }: LogoProps) {
           </span>
           s
         </div>
-        <div className="text-[9px] font-bold tracking-[0.5em] text-[#0F2342] mt-1 pl-[1px]">
+        <div className="text-[9px] font-bold tracking-[0.5em] text-[#0F2342] mt-1 pl-[1px] whitespace-nowrap">
           MEDIA
         </div>
       </div>

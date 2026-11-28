@@ -10,6 +10,9 @@ export interface NavLinkItem {
   href: string;
   isDropdown?: boolean;
   dropdownItems?: NavDropdownItem[];
+  viewAllHref?: string;
+  viewAllLabel?: string;
+  columns?: 1 | 2;
 }
 
 export interface NavigationContent {
@@ -26,6 +29,9 @@ export const navigationContent: NavigationContent = {
       label: "Services",
       href: "/#services",
       isDropdown: true,
+      columns: 2,
+      viewAllHref: "/#services",
+      viewAllLabel: "View all services",
       dropdownItems: [
         {
           title: "Performance Marketing",
@@ -73,6 +79,9 @@ export const navigationContent: NavigationContent = {
       label: "Industries",
       href: "/industries",
       isDropdown: true,
+      columns: 2,
+      viewAllHref: "/industries",
+      viewAllLabel: "View all industries",
       dropdownItems: [
         {
           title: "E-commerce",
@@ -136,12 +145,42 @@ export const navigationContent: NavigationContent = {
         },
       ],
     },
-    { label: "Case studies", href: "/case-studies" },
-    { label: "How we work", href: "/how-we-work" },
-    { label: "Plans and pricing", href: "/pricing" },
-    { label: "About", href: "/about" },
-    { label: "Blog", href: "/blog" },
-    { label: "Careers", href: "/careers" },
+    {
+      label: "Case studies",
+      href: "/case-studies",
+    },
+    {
+      label: "Pricing",
+      href: "/pricing",
+    },
+    {
+      label: "Company",
+      href: "/about",
+      isDropdown: true,
+      columns: 1,
+      dropdownItems: [
+        {
+          title: "About",
+          description: "Our background, founders, and performance marketing philosophy.",
+          href: "/about",
+        },
+        {
+          title: "How we work",
+          description: "Our 5-stage delivery methodology, reporting cadences, and agency comparisons.",
+          href: "/how-we-work",
+        },
+        {
+          title: "Blog",
+          description: "Practical guides and data benchmarks on ROAS, CAC, and Meta ads.",
+          href: "/blog",
+        },
+        {
+          title: "Careers",
+          description: "Explore opportunities and internship positions at Hypnocis Media.",
+          href: "/careers",
+        },
+      ],
+    },
   ],
   cta: {
     label: "Book consultation",
