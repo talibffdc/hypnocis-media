@@ -60,12 +60,21 @@ export function CaseStudies() {
         ))}
       </div>
 
-      <div className="mt-10 text-center">
+      <div className="mt-10 text-center flex flex-wrap items-center justify-center gap-6">
         <Link
           href="/case-studies"
           className="inline-flex items-center gap-2 text-sm font-bold text-[#2563EB] hover:text-[#1D4ED8] transition-colors"
         >
           <span>View all client case studies</span>
+          <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+          </svg>
+        </Link>
+        <Link
+          href="/case-studies#meta-ads-portfolio"
+          className="inline-flex items-center gap-2 text-sm font-bold text-[#0F766E] hover:text-[#0D9488] transition-colors"
+        >
+          <span>Explore Meta Ads campaign portfolio (20 brands)</span>
           <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
           </svg>

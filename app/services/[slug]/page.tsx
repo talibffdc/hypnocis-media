@@ -307,6 +307,17 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                   </Link>
                 ))}
               </div>
+
+              {service.slug === "performance-marketing" && (
+                <div className="mt-10 text-center">
+                  <Link
+                    href="/case-studies#meta-ads-portfolio"
+                    className="inline-flex items-center gap-2 text-sm font-bold text-[#2563EB] hover:text-[#1D4ED8] transition-colors"
+                  >
+                    <span>Explore verified Meta Ads campaign snapshots across 20 brands →</span>
+                  </Link>
+                </div>
+              )}
             </div>
           </section>
         )}

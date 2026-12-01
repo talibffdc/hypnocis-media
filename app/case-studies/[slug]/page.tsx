@@ -3,6 +3,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { caseStudies } from "@/content/caseStudies";
+import { metaAdsPortfolio } from "@/content/metaAdsPortfolio";
+import { ClientCampaignCard } from "@/components/sections/MetaAdsPortfolio";
 import { Navbar } from "@/components/sections/Navbar";
 import { Footer } from "@/components/sections/Footer";
 import { Button } from "@/components/common/Button";
@@ -55,6 +57,10 @@ export default async function CaseStudyDetailPage({
   if (!study) {
     notFound();
   }
+
+  const portfolioSnapshot = metaAdsPortfolio.find(
+    (item) => item.caseStudySlug === study.slug
+  );
 
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
 
@@ -255,6 +261,15 @@ export default async function CaseStudyDetailPage({
                 )}
               </section>
             ))}
+
+            {portfolioSnapshot && (
+              <section className="pt-6 border-t border-[#E3ECF8] space-y-4">
+                <div className="text-xs font-bold uppercase tracking-wider text-[#2563EB]">
+                  Verified Ads Manager Snapshot
+                </div>
+                <ClientCampaignCard client={portfolioSnapshot} showCaseStudyLink={false} />
+              </section>
+            )}
 
             {/* Bottom Actions and Footnote */}
             <div className="pt-8 border-t border-[#E3ECF8] space-y-6">

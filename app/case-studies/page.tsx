@@ -5,6 +5,7 @@ import { caseStudies } from "@/content/caseStudies";
 import { Navbar } from "@/components/sections/Navbar";
 import { Footer } from "@/components/sections/Footer";
 import { Button } from "@/components/common/Button";
+import { MetaAdsPortfolio } from "@/components/sections/MetaAdsPortfolio";
 
 export const metadata: Metadata = {
   title: "Client Case Studies | Hypnocis Media",
@@ -164,6 +165,9 @@ export default function CaseStudiesIndexPage() {
             .
           </div>
         </section>
+
+        {/* Verified Meta Ads Portfolio Across 20+ Brands */}
+        <MetaAdsPortfolio />
 
         {/* CTA Strip */}
         <section className="bg-white border-t border-[#E3ECF8] py-16">
